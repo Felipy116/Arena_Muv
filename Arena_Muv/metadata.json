@@ -1,0 +1,7 @@
+{
+  "name": "Move Arena",
+  "description": "A comprehensive fitness ecosystem for students and teachers, featuring gamification, rewards, and real-time tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
